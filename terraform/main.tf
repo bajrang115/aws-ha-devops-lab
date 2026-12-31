@@ -15,6 +15,6 @@ module "ec2" {
   key_name         = var.key_name
   ami_id           = var.ami_id
   allowed_ssh_cidr = var.allowed_ssh_cidr
-  instance_count   = 3
+  instance_count   = 1
   instance_type    = "t3.micro"
 }
